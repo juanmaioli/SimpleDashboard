@@ -12,12 +12,12 @@
   "type": "commonjs",
   "dependencies": {
     "adm-zip": "^0.6.1",
-    "axios": "^1.20.0",
-    "better-sqlite3": "^12.9.0",
-    "body-parser": "^2.3.0",
+    "axios": "^1.22.0",
+    "better-sqlite3": "^12.11.1",
+    "body-parser": "^2.4.0",
     "dotenv": "^17.4.2",
     "ejs": "^5.0.2",
-    "express": "^5.2.1",
-    "multer": "^2.3.0"
+    "express": "^5.3.0",
+    "multer": "^2.5.0"
   }
 }
